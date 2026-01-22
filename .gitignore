@@ -1,0 +1,24 @@
+# Virtual env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env & secrets
+.env
+
+# Tokens & OAuth
+backend/integrations/youtube/token.json
+backend/integrations/youtube/client_secret.json
+
+# Data & runtime files
+backend/data/input/*
+!backend/data/input/.gitkeep
+
+# Videos
+*.mp4
+
+# IDE
+.vscode/

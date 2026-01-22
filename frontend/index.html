@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Video Control Panel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Видео на сервере</h1>
+    <label class="upload-btn">
+        Загрузить видео
+        <input type="file" id="uploadInput" accept="video/mp4" hidden>
+    </label>
+</header>
+
+<section id="gallery"></section>
+
+<section id="tasks">
+
+    <div class="task" data-type="instagram">
+        <h2>📸 Instagram</h2>
+        <div class="dropzone">Перетащи видео сюда</div>
+        <textarea placeholder="Описание"></textarea>
+        <button>Опубликовать</button>
+        <p class="status"></p>
+    </div>
+
+    <div class="task" data-type="youtube">
+        <h2>▶️ YouTube</h2>
+        <div class="dropzone">Перетащи видео сюда</div>
+        <textarea placeholder="Описание"></textarea>
+        <button>Опубликовать</button>
+        <p class="status"></p>
+    </div>
+
+</section>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
